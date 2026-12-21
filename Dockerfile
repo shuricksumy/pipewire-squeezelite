@@ -43,7 +43,7 @@ RUN BUILD_OPTS="$(./squeezelite -? 2>&1 | grep '^Build options:')" && \
     done
 
 # --- Stage 2: Runtime ---
-FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 # Changing this busts the apt cache so the weekly rebuild actually picks up
 # Debian security updates (CI sets it to the ISO week). apt-get upgrade applies
